@@ -1,0 +1,9 @@
+{
+  "name": "marisols-bakery-cafe-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Marisol's Bakery & Cafe — Puerto Rican bakery & cafe on Pricetown Rd, Temple PA. Template v2 T1 (2026-11-26, t_3469abda).",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
