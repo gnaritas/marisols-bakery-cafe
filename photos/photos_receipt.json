@@ -14,42 +14,46 @@
   {
    "file": "photo-9.jpg",
    "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLddQWb9iajG4E--hc2VDT1apcJiECGith0AzhFcK0A6X-dpdnIrj5Ag-qkhaFgyTTNRQEt1B4PYIO6dZjgO7EcI6IL65QGkzDzAwTABv1e6TD0s2eI7ZUEZx8FSJH3P7NE6vlGw=w900-h675-p-k-no",
-   "bytes": 201740,
-   "w": 900,
-   "h": 675,
-   "sha256": "b02a4a12aa6caefd",
+   "bytes": 94119,
+   "w": 800,
+   "h": 600,
+   "sha256": "54bf0c4d1a6ef461",
    "alt": "Marisol's takeout container of crescent pastries labeled Marisol's Cakes & Decorations",
-   "verdict": "MATCH - in-frame name: round lid sticker reads 'Marisol's' / 'Cakes & Decorations' (smiling woman + blue cake logo family); crescent pastries match empanadillas per Reading Eagle 2020-10-08"
+   "verdict": "MATCH - in-frame name: round lid sticker reads 'Marisol's' / 'Cakes & Decorations' (smiling woman + blue cake logo family); crescent pastries match empanadillas per Reading Eagle 2020-10-08",
+   "recompress": "2026-12-11: 900x675 -> 800x600, progressive JPEG (per-page weight gate); original kept as <file>.orig"
   },
   {
    "file": "photo-8.jpg",
    "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcDVW3Kxdv6xi1rhtv0PXTuBESb_DPoNLfrqiZGbY9SNwmVJ5wgUp6ESWiBHtzqov7VXJEEx6ERyCIHxGdW2I06d4VtVi5FneA2ahhyJzcOGYk9wfdxUMB8DRjmjf9iKlJBurg=w900-h675-p-k-no",
-   "bytes": 256717,
-   "w": 900,
-   "h": 675,
-   "sha256": "b40f0b18f240b165",
+   "bytes": 113028,
+   "w": 800,
+   "h": 600,
+   "sha256": "59ed41e96ccf1da9",
    "alt": "Whole pig roasting over coals - Marisol's signature whole-pig roast",
-   "verdict": "MATCH - whole hog roast over coals; Reading Eagle 2020-10-08: 'whole pig roasts to sell out within an hour', grill out front Thu-Sat; unbranded but listing-published"
+   "verdict": "MATCH - whole hog roast over coals; Reading Eagle 2020-10-08: 'whole pig roasts to sell out within an hour', grill out front Thu-Sat; unbranded but listing-published",
+   "recompress": "2026-12-11: 900x675 -> 800x600, progressive JPEG (per-page weight gate); original kept as <file>.orig"
   },
   {
    "file": "photo-5.jpg",
    "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe2syaeClnMuRmg2_0oP4r0_jahIy3M2uRw4wqMEJqQonAWE9pexayShlVuA_QMpKvKG_mxTq46WfbQRqTA1gLbnLk7zfHSD2rAV00kgJVr1YV4u3GmBxgrF1gvaRkXLwAevmiW=w900-h675-p-k-no",
-   "bytes": 279956,
-   "w": 900,
-   "h": 675,
-   "sha256": "8115d10b782793bf",
+   "bytes": 108603,
+   "w": 800,
+   "h": 600,
+   "sha256": "b85c6f31b4de183b",
    "alt": "Plate of fried maduros with seasoned ground beef",
-   "verdict": "MATCH - maduros + carne molida plate; Puerto Rican cafeteria-style menu per Reading Eagle 2020-10-08; unbranded but listing-published"
+   "verdict": "MATCH - maduros + carne molida plate; Puerto Rican cafeteria-style menu per Reading Eagle 2020-10-08; unbranded but listing-published",
+   "recompress": "2026-12-11: 900x675 -> 800x600, progressive JPEG (per-page weight gate); original kept as <file>.orig"
   },
   {
    "file": "photo-10.jpg",
    "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfsbIMGtuldmdMloMFVZwk3E2Arqg69bNGEYjOHmztp6jkZMdrWm9wg-pP8e8LWgPIk6vLwwy0idKNUG4k8FkQeBfIWTRmpzBAYbP0ZxQQ6fCXoUSjCH2QC5-PFPfMFI00yZ8E=w900-h675-p-k-no",
-   "bytes": 120640,
-   "w": 900,
-   "h": 675,
-   "sha256": "7c999d13af403da1",
+   "bytes": 70480,
+   "w": 800,
+   "h": 600,
+   "sha256": "3e1f5e3c0c7f0459",
    "alt": "Sculpted custom cake of a medical professional in a white coat with stethoscope",
-   "verdict": "MATCH - sculpted novelty cake (medical professional); Maldonado custom-cake craft per Reading Eagle 2020-10-08; unbranded but listing-published"
+   "verdict": "MATCH - sculpted novelty cake (medical professional); Maldonado custom-cake craft per Reading Eagle 2020-10-08; unbranded but listing-published",
+   "recompress": "2026-12-11: 900x675 -> 800x600, progressive JPEG (per-page weight gate); original kept as <file>.orig"
   }
  ]
 }
