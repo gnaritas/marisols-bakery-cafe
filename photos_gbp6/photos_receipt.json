@@ -1,0 +1,62 @@
+{
+ "slug": "marisols-bakery-cafe",
+ "biz": "Marisol's Bakery & Caf\u00e9",
+ "detail_name": "Marisol's Bakery \\u0026 Caf\u00e9",
+ "matched_name": "Marisol's Bakery & Caf\u00e9",
+ "matched_addr": "2903 Pricetown Rd, Temple, PA 19560",
+ "fid": "0x89c679caa605795b:0xe7611df50f252af7",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-11T12:03:03-0800",
+ "count": 6,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcUzSHgm11BXSSaC2KxWT6X2tpHm1gs25qNkD17ApF9hTI3ghuIyaI1hYtxMyK5pp4qdtwYvTLho4q9y3AXk-cqPuxRm-t2nJvWSlxtYY31jEfOW2aDWZPkZb7XtzwWznkRD2Zj=w900-h675-p-k-no",
+   "bytes": 149643,
+   "w": 900,
+   "h": 675,
+   "sha256": "52d3e7da5d9f1547"
+  },
+  {
+   "file": "photo-2.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeasKYuiSWezvzL7PbxewEdhgzhbUaWWecOVoBhnOY035PXaWBcJ9j_X3mY0jxOB6bSgdJ5c6-JoSG41Hc-JOHS6mwFl6yXSeQSWrFQsDBJciFGiwvYu6wb61Gi0v5y2U-n_tz-2g=w900-h675-p-k-no",
+   "bytes": 231553,
+   "w": 900,
+   "h": 675,
+   "sha256": "c03560abd6bbedfd"
+  },
+  {
+   "file": "photo-3.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc_vg482lC7TgDrVGOrL1WcDHUeWdv0YUf9U0xZ-V0Jugy6hr2kHYhE8XJB4_vT-3cFWRavRwncOI7J5UtazV-ZWfb-iqE6DJxQM3M2BeKi529NXIfmEIab_2P8LtEO3TJFB6M-=w900-h675-p-k-no",
+   "bytes": 65347,
+   "w": 900,
+   "h": 675,
+   "sha256": "6fe81c1994fae959"
+  },
+  {
+   "file": "photo-4.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdvuEzXHg0_xPYMviAnfR6ydnBXb0kfNeV4c3FPrYKnVeYTKdVs6SzQr17z0mG94A_lWDyLxuzvVby4-dDs0YjVzC2aIKypcaPTvvRQ5ky5ext3smABZUmg6E_WNeGA1GWv44PB=w900-h675-p-k-no",
+   "bytes": 135796,
+   "w": 900,
+   "h": 675,
+   "sha256": "0604725be8314748"
+  },
+  {
+   "file": "photo-5.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe2syaeClnMuRmg2_0oP4r0_jahIy3M2uRw4wqMEJqQonAWE9pexayShlVuA_QMpKvKG_mxTq46WfbQRqTA1gLbnLk7zfHSD2rAV00kgJVr1YV4u3GmBxgrF1gvaRkXLwAevmiW=w900-h675-p-k-no",
+   "bytes": 279956,
+   "w": 900,
+   "h": 675,
+   "sha256": "8115d10b782793bf"
+  },
+  {
+   "file": "photo-6.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeu25LnwXGYyeZfYbuvze36KNI5MuyfYyrRh1OcB--Jahk2J7tdegWq93kemfu6BX__JvDTK0WTk87yhr1NccddbEYw-ACiJRyEa66G9Q8hHveYR9xgWOXiAHjuFKg0pnfwfInp=w900-h675-p-k-no",
+   "bytes": 129033,
+   "w": 900,
+   "h": 675,
+   "sha256": "fe92a6e0b0e86ac7"
+  }
+ ],
+ "photos_available_on_listing": 10
+}
